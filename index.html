@@ -343,7 +343,7 @@
       <span id="cloudStatusBadge" class="pill pill-green">Conectado · Listo para guardar</span>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-      <input type="text" id="gsWebAppUrl" value="https://script.google.com/macros/s/AKfycbyc54DkSQwqD1vJye1qiTPpcK45e1swoj7jMKRAXri8FCOeBcQbyVZI9A2WbCwpNqoxHQ/exec" placeholder="https://script.google.com/macros/s/.../exec" style="flex:1;min-width:260px;background:#0d1217;color:#f1f5f9;border:1px solid var(--border-subtle);padding:7px 10px;border-radius:8px;font-size:0.8rem;" />
+      <input type="text" id="gsWebAppUrl" value="https://script.google.com/macros/s/AKfycbyzKvS-aaZxzy3E8ID-SjrL2vwm-f1-3YAcXCbXFRHO0okulV4UUZqNYFrh0Oo75BW4YA/exec" placeholder="https://script.google.com/macros/s/.../exec" style="flex:1;min-width:260px;background:#0d1217;color:#f1f5f9;border:1px solid var(--border-subtle);padding:7px 10px;border-radius:8px;font-size:0.8rem;" />
       <button class="btn btn-gold btn-sm" onclick="saveCloudUrl()">💾 Guardar URL</button>
       <button class="btn btn-sm" onclick="testCloudPing()">🔌 Probar Conexión (Ping)</button>
       <button class="btn btn-green btn-sm" onclick="syncAllToCloud()">☁️ Subir / Sincronizar Ahora</button>
@@ -4327,7 +4327,7 @@ function renderSortBars() {
 
 
 // ================= SINCRONIZACIÓN GOOGLE SHEETS + APPS SCRIPT =================
-const DEFAULT_GS_URL = "https://script.google.com/macros/s/AKfycbyc54DkSQwqD1vJye1qiTPpcK45e1swoj7jMKRAXri8FCOeBcQbyVZI9A2WbCwpNqoxHQ/exec";
+const DEFAULT_GS_URL = "https://script.google.com/macros/s/AKfycbyzKvS-aaZxzy3E8ID-SjrL2vwm-f1-3YAcXCbXFRHO0okulV4UUZqNYFrh0Oo75BW4YA/exec";
 
 function getCloudUrl() {
   const inp = document.getElementById('gsWebAppUrl');
